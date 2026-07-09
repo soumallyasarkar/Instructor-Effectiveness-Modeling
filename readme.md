@@ -310,7 +310,7 @@ Potential extensions include:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Instructor-Effectiveness-Modeling.git
+git clone https://github.com/soumallyasarkar/Instructor-Effectiveness-Modeling.git
 ```
 
 Navigate to the project directory:
@@ -348,6 +348,9 @@ jupyter notebook
 # License
 
 This project is licensed under the **MIT License**.
+---
+# Google Collab Link
+- notebook: https://drive.google.com/file/d/1tTPR7ZobEOKNlE5kq5wMg991XIaeffpr/view?usp=sharing
 
 ---
 
