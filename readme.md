@@ -6,6 +6,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn)
 
 ![License](https://img.shields.io/badge/License-MIT-green)
+
 An end-to-end **Machine Learning** project that estimates instructor effectiveness for an EdTech platform using learner outcomes, engagement metrics, and learner feedback.
 
 The project demonstrates a complete data science workflow, including:
@@ -348,15 +349,18 @@ jupyter notebook
 # License
 
 This project is licensed under the **MIT License**.
+
 ---
+
 # Google Collab Link
+
 - notebook: https://drive.google.com/file/d/1tTPR7ZobEOKNlE5kq5wMg991XIaeffpr/view?usp=sharing
 
 ---
 
 #  Author
 
-**Soumallya Sarkar**
+## **Soumallya Sarkar**
 
 - Email: soumallyasarkar9@gmail.com
 - LinkedIn: https://www.linkedin.com/in/soumallya-sarkar-29aa8626b/
